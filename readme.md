@@ -2,6 +2,8 @@
 
 This document presents a comprehensive product overview, design showcase, and architectural case study of **Ultriti Cart**. It is designed for recruiters, interviewers, and stakeholders to understand the engineering effort, system capabilities, and technical solutions implemented in this project without exposing underlying source code.
 
+app link:- [Visit Ultriti Cart](https://ultriticart.in/)
+
 ---
 
 ## 1. Project Vision & Goals
